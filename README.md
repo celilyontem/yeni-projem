@@ -1,0 +1,2 @@
+# yeni-projem
+Deneme Projem 
